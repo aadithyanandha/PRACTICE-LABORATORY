@@ -26,3 +26,7 @@
 | 14 | `14-Unit4-NumPyPractice.ipynb` | Unit 4: Numerical Computing with NumPy (Sessions 1–5) |
 | 15 | `15-Unit5-PandasPractice.ipynb` | Unit 5: Data Analysis with Pandas (Sessions 1–5) |
 | 16 | `16-Unit6-VisualisationAndEDA.ipynb` | Unit 6: Visualisation & Exploratory Data Analysis (Sessions 1–5) |
+| 17 | `17-Units4to6-QuickPractice-and-Plotly.ipynb` | Units 4–6 Quick Practice (15 Prompts) & Live Plotly Express Charts |
+| 18 | `Question_Bank_4_to_6/Question_Bank_4_590032662.ipynb` | Question Bank Series 4 — Pandas & DataFrames (14 Questions) |
+| 19 | `Question_Bank_4_to_6/Question_Bank_5_590032662.ipynb` | Question Bank Series 5 — Visualisation & EDA (14 Questions) |
+| 20 | `Question_Bank_4_to_6/Question_Bank_6_590032662.ipynb` | Question Bank Series 6 — Visualisation & ML Data Prep (14 Questions) |
